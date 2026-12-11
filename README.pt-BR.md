@@ -11,7 +11,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/github/license/alyssom-fernandes/Docke" alt="Licença: MIT" /></a>
 </p>
 
-<p align="center"><a href="README.md">Read in English</a></p>
+<p align="center"><b>Demonstração: <a href="https://docke-two.vercel.app">docke-two.vercel.app</a></b> (dados fictícios; a primeira visita pode levar alguns segundos enquanto a API liga) · <a href="README.md">Read in English</a></p>
 
 ![Tela de entrada do Docke](.github/readme/login.png)
 
@@ -88,7 +88,7 @@ Sem credenciais do R2, a API guarda os arquivos no disco local (modo de desenvol
 
 ## Testes
 
-- `backend/tests`: 13 testes de integração em pytest (RLS, inclusive o limite de colunas no próprio perfil e as partições da trilha; permissões; sincronização do OCR; mover pasta; links de compartilhamento, com a exclusão definitiva de link fixado numa versão e o papel dos links públicos; e a trilha de auditoria detectando evento alterado, apagado ou truncado e recusando empresa a que quem chama não tem acesso) contra um Supabase local real.
+- `backend/tests`: 284 testes em pytest na última execução do CI no `main` (11/12/2026), a maioria de integração (RLS, inclusive o limite de colunas no próprio perfil e as partições da trilha; permissões; sincronização do OCR; mover pasta; links de compartilhamento, com a exclusão definitiva de link fixado numa versão e o papel dos links públicos; e a trilha de auditoria detectando evento alterado, apagado ou truncado e recusando empresa a que quem chama não tem acesso) contra um Supabase local real.
 - `frontend/e2e`: 4 specs do Playwright (login demo, troca de identidade, preview de PDF, link direto da busca).
 - O CI roda os dois a cada push na `main`.
 
