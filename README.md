@@ -11,7 +11,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/github/license/alyssom-fernandes/Docke" alt="License: MIT" /></a>
 </p>
 
-<p align="center"><a href="README.pt-BR.md">Leia em português</a></p>
+<p align="center"><b>Live demo: <a href="https://docke-two.vercel.app">docke-two.vercel.app</a></b> (fictitious data; the first visit can take a few seconds while the API starts) · <a href="README.pt-BR.md">Leia em português</a></p>
 
 ![Docke sign-in page](.github/readme/login.png)
 
@@ -88,7 +88,7 @@ Without R2 credentials the API stores files on local disk (development mode).
 
 ## Tests
 
-- `backend/tests`: 13 pytest integration tests (RLS, including column limits on the user's own profile and the activity log partitions; permissions; OCR sync; folder move; share links, with permanent deletion of a version-pinned link and the public link role; and the audit chain catching an edited, deleted or truncated event and refusing a company the caller has no access to) against a real local Supabase.
+- `backend/tests`: 284 pytest tests in the last CI run on `main` (November 30, 2026), most of them integration tests (RLS, including column limits on the user's own profile and the activity log partitions; permissions; OCR sync; folder move; share links, with permanent deletion of a version-pinned link and the public link role; and the audit chain catching an edited, deleted or truncated event and refusing a company the caller has no access to) against a real local Supabase.
 - `frontend/e2e`: 5 Playwright specs (demo login, identity switch, PDF preview, search deep link, and a cold start where the first API call is refused).
 - CI runs both on every push to `main`.
 
